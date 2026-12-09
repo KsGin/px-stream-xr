@@ -1,0 +1,44 @@
+app:
+  id: "7717132330405756928"
+  name: PX 串流
+  slogan: 在共享空间打开 16:9 高清巨幕，低延迟畅玩主机大作
+  description: |-
+    一款专为 PICO OS 6 打造的开源空间主机串流客户端，基于 chiaki-ng 协议与 SpatialUI 原生设计，让你在共享空间多窗口中随时展开 16:9 高清影院巨幕，以低延迟流畅游玩家用游戏主机（PS5 / PS4）大作。无论是客厅沙发还是书桌前，都能自由缩放巨幕位置，并借助不遮挡画面的外置悬浮空间面板随时调校画质与手柄映射。
+
+    ### 核心能力
+    - **高清低延迟串流**：支持 1080p 60FPS（HEVC / HEVC HDR / H.264）与 15M–50M 码率调节，集成 FSR 1.0 与 AMD CAS 实时锐化、HDR 色调映射，以及极速直出 / 轻柔稳帧 / 90Hz 插帧策略。
+    - **不遮挡空间控件**：底部自动收起极简胶囊与悬浮玻璃工具条，右侧 -20° 翼展子窗口提供「画质调校」与「手柄控制」，顶部可选悬浮实时性能状态条。
+    - **灵活手柄兼容**：默认共享空间直通蓝牙 / USB 游戏手柄，并支持一键切换 PICO 双手柄模拟、交换 ✕ / ○ 与反转摇杆 Y 轴。
+    - **本地与远程连接**：自动发现局域网主机并支持一键唤醒与三步配对；内置账号授权支持远程连接及自定义远程地址，断流超时可一键重连。
+
+    ### 使用方式与场景
+    打开应用即可在主机大厅发现并配对同局域网主机，或在设置中完成远程授权后跨网络畅玩；无主机时亦可在「设置 → 画面增强」进入画质预览体验。适合居家大屏沉浸游玩与多任务轻度休闲场景。（独立第三方开源客户端，遵循 AGPL-3.0 许可。）
+  tags:
+    - 影音娱乐
+  category: application
+  icon: assets/icon.jpg
+  landscape: assets/landscape.png
+  detail_images:
+    - assets/detail_01.png
+    - assets/detail_02.png
+    - assets/detail_03.png
+    - assets/detail_04.png
+    - assets/detail_05.png
+  videos: []
+version:
+  name: V1.0.0
+  notes: |-
+    - 新增：PICO OS 6 共享空间 16:9 高清巨幕串流（支持 1080p 60FPS、HEVC / HEVC HDR / H.264 与 15M–50M 码率）
+    - 新增：局域网主机自动发现、一键唤醒、三步配对向导与远程连接支持
+    - 新增：外置悬浮底部工具条、右侧 -20° 翼展「画质调校 / 手柄控制」子窗口与顶部实时性能状态条
+    - 新增：FSR 1.0 / CAS 实时锐化、HDR 色调映射，以及蓝牙手柄直通与 PICO 双手柄模拟
+    - 优化：休眠唤醒或网络波动断流超时提供非阻塞「一键重连」提示，支持 16KB 页对齐原生库
+build:
+  repo_url: https://github.com/KsGin/px-stream-xr
+  repo_visibility: public
+  tech_stack: android_spatial
+  ai_tool: AGY
+  ai_model: gemini-3.1-pro
+  features:
+    - none
+  teammates: []

@@ -1,0 +1,22 @@
+Third-Party Open Source Notices
+================================
+
+This application incorporates or links against the following open-source components:
+
+1. chiaki-ng (libchiaki-jni)
+   - Upstream: https://github.com/streetpea/chiaki-ng
+   - License: GNU Affero General Public License v3.0 only (AGPL-3.0-only) with OpenSSL Exception
+   - Usage: Remote Play discovery, pairing, PSN cloud signaling, and low-latency stream protocol.
+   - Prebuilt arm64-v8a native library compiled with Android NDK 28 (16KB page-size aligned).
+
+2. Google Oboe
+   - Upstream: https://github.com/google/oboe
+   - License: Apache License 2.0
+   - Usage: Low-latency AAudio / OpenSL ES audio output pipeline.
+
+3. OpenSSL, libcurl, json-c, miniupnpc, nanopb, jerasure, gf-complete (statically linked inside libchiaki-jni)
+   - Respective open-source licenses as distributed with upstream chiaki-ng.
+
+Note: PlayStation, PS5, PS4, DualSense, and DualShock are registered trademarks of Sony Interactive
+Entertainment Inc. This is an independent third-party spatial streaming client and is not affiliated
+with, endorsed by, or sponsored by Sony Interactive Entertainment Inc.

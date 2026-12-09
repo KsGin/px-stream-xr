@@ -1,0 +1,23 @@
+# VibeLab & local publishing / environment artifacts (never track)
+/.pico-env.json
+/assets/
+.vibelab/
+
+# Gradle & Android build outputs
+.gradle/
+.kotlin/
+build/
+app/build/
+app/.cxx/
+local.properties
+*.apk
+*.aab
+*.ap_
+*.dex
+*.jks
+*.keystore
+
+# IDE & OS
+.idea/
+*.iml
+.DS_Store
